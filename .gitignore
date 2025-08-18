@@ -1,0 +1,8 @@
+.backend_pid
+.frontend_pid
+backend/venv
+frontend/node_modules
+backend/instance
+backend/backend.log
+frontend/frontend.log
+backend/__pycache__/
